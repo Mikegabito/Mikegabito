@@ -1,43 +1,79 @@
-<h1 align="center">Hi 👋, I'm Nelson Maida</h1>
-<h3 align="center">I am a Data Analyst & AI with a strong background in logistics, quality management, and process optimization.
-I am currently expanding my technical skills through the Data Analyst & AI program, focusing on Python, SQL, data modeling, and AI-driven solutions. I am also the founder of Yaidea Cloud Ltd, a startup that develops automation and AI solutions for small and medium businesses.</h3>
+# Nelson Alberto Campos Maida
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mikegabito&label=Profile%20views&color=0e75b6&style=flat" alt="mikegabito" /> </p>
+**AI and automation for real operations** — logistics, quality, manufacturing and SMEs.
 
-- 🔭 I’m finish my project you could check it here: [Course Project](https://github.com/Mikegabito/dataprojectdevelhope-)
+I spent years in logistics, quality management and international trade before
+building software. Today I combine international business, procurement and AI
+transformation at a manufacturing company in Brescia, Italy, and I founded
+**Yaidea Cloud** to bring automation and AI to small and medium businesses.
+My edge is domain first: I build systems for problems I have lived, and the
+people who use them every day are down the corridor.
 
-- 🌱 I’m currently learning **Data Science**
+🌐 Portfolio: TODO (Yaidea website) · 💼 [LinkedIn](https://www.linkedin.com/in/nelson-a-campos-maida-255a6945)
+🗣️ Spanish · Italian · English
 
-- 👯 I’m looking to collaborate on **Data Projects**
+## What I build
 
-- 👨‍💻 All of my projects are available at [https://github.com/Mikegabito](https://github.com/Mikegabito) This repository includes exercises, projects, and scripts developed during my progression as a Data Analyst & AI trainee. It aims to showcase my growth in:
-Writing clean Python code
-Solving analytical problems
-Building automation logic
-Working with data step by step
-Applying version control with Git and GitHub
+- **Production ERP** *(internal project, in production)* — custom web ERP for a
+  manufacturing company: articles, warehouse, customer orders, MRP, production
+  orders, purchasing, sales documents and shop-floor tracking. Python/FastAPI,
+  PostgreSQL (80+ migrations), role-based permissions, append-only audit log,
+  encrypted backups, local voice commands and a local read-only AI assistant.
+  No data leaves the company.
+- **Production panels** *(internal, in use)* — Python pipelines that cross-check
+  the ERP (read-only), shared calendars and OCR of scanned work sheets to
+  generate production and worker-time dashboards several times a day.
+- **Amada tooling panel** *(internal, in use)* — real-time web panel for the
+  tooling mounted on two punch presses, with chat, presence and a read-only
+  voice assistant. Replaced scattered Excel sheets.
+- **Leonardo, commercial email agent** *(in development)* — watches a sales
+  rep's local Thunderbird mailboxes and sends Telegram alerts before a quote
+  request or client email goes unanswered past its deadline. Single Python
+  script, standard library only, business-day deadlines with Italian holidays.
+- **Leonardo CAD** *(in development)* — parametric Python scripts that generate
+  2D DXF technical drawings and 3D STEP/STL models for metalworking parts
+  (ezdxf, CadQuery). Heading toward BOM, work cycles and ERP integration.
+- **Industrial websites** *(public, in production)* — a 3D animated landing
+  (Three.js, GSAP, WebGL chroma-key video avatar) and a corporate site with a
+  Python static generator in 5 languages, browsable catalogue, quote-request
+  cart and PHP endpoints with proof-of-work anti-bot protection:
+  [gfrack.it](https://gfrack.it) · [gfpracktelai.it](https://gfpracktelai.it).
+  Plus an aluminium-treatment corporate site in 4 languages, GDPR without a
+  cookie banner, and sites for a clinical psychologist and a charity literary
+  contest.
+- **GTALENT** *(functional design)* — skill-first recruitment platform design:
+  AI-assisted matching, hard/soft skill assessment and practical challenges,
+  with a diversity and inclusion focus.
+- **YAIDEA LogiFlow** *(concept)* — SaaS concept for logistics SMEs and 3PLs:
+  document centralisation, data validation, checklist automation, compliance
+  support and predictive analysis.
 
-- 📝 I regularly write articles on [www.yaideacloudltd.com](www.yaideacloudltd.com)
+> Internal projects are described in general terms on purpose: the code and
+> data belong to the company, so there is no public repo for them. Happy to
+> walk through the architecture and trade-offs in a conversation.
 
-- 💬 Ask me about **Prompt Engineering**
+## Stack
 
-- 📫 How to reach me **yaideacloudltd@gmail.com** 
+Python · FastAPI · SQL · PostgreSQL · JavaScript · HTML/CSS · Three.js/WebGL ·
+PHP · LLMs and AI agents · prompt engineering · Pandas/NumPy · OCR and data
+integration
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/nelson-a-campos-maida-255a6945](https://www.linkedin.com/in/nelson-a-campos-maida-255a6945) Career Goals 
-I am transitioning into data-focused technical roles where I can combine:
-Data Analysis, Process Automation, AI-Driven Solutions, Operational Efficiency, My goal is to contribute to teams that value structured reasoning, reliable data pipelines, and analytical thinking.
+## Background
 
-- ⚡ Fun fact **I love Metal Music**
+- GFP RACK SRL, Brescia — International Business, Procurement & AI
+  Transformation (since 2026); previously Export & Quality Manager (2021–2025)
+- Founder, Yaidea Cloud Ltd — automation and AI for SMEs (since 2025)
+- BSI Group — ISO 9001/14001 Lead Auditor (2017–2020)
+- Hamburg Süd — quality and environment (2012–2016)
+- Crowley Maritime — continuous improvement analyst (2006–2012)
+- Data & AI Analyst programme (Develhope); MSc Finance and Risk Management
+  (Università di Brescia)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/elementsv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="elementsv" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nelson-a-campos-maida" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nelson-a-campos-maida" height="30" width="40" /></a>
-<a href="https://fb.com/nelson.maida" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nelson.maida" height="30" width="40" /></a>
-<a href="https://instagram.com/nelsonmikes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nelsonmikes" height="30" width="40" /></a>
-</p>
+## Certifications (selection)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+DeepLearning.AI Machine Learning and Deep Learning Specializations ·
+Generative AI with Large Language Models · Google Data Analytics ·
+Vanderbilt AI Agent Developer · Hugging Face AI Agents Fundamentals ·
+Oracle OCI AI Foundations · AWS AI Practitioner · ISO 9001 Lead Auditor (BSI)
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mikegabito&show_icons=true&locale=en&layout=compact" alt="mikegabito" 
+Full list on [LinkedIn](https://www.linkedin.com/in/nelson-a-campos-maida-255a6945).
